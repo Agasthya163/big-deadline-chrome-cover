@@ -1,0 +1,141 @@
+:root {
+  color-scheme: light;
+  --background: #f4fff8;
+  --headline: #000f08;
+  --countdown: #1c3738;
+  --secondary: #4d4847;
+  --timer-surface: rgba(139, 170, 173, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--headline);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: var(--background);
+}
+
+.shell {
+  display: grid;
+  min-height: 100vh;
+  padding: clamp(24px, 5vw, 60px);
+  place-items: center;
+}
+
+.countdown {
+  width: min(100%, 820px);
+  margin-inline: auto;
+  text-align: center;
+}
+
+h1 {
+  max-width: 13ch;
+  margin: 0 auto;
+  color: var(--headline);
+  font-size: clamp(3rem, 6.2vw, 5.4rem);
+  font-weight: 850;
+  line-height: 0.96;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+
+.day-count {
+  display: flex;
+  gap: clamp(14px, 3vw, 24px);
+  align-items: baseline;
+  justify-content: center;
+  margin-top: clamp(20px, 4vw, 34px);
+}
+
+.days-value {
+  color: var(--countdown);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(5.5rem, 16vw, 10.5rem);
+  font-weight: 900;
+  line-height: 0.86;
+  letter-spacing: 0;
+}
+
+.days-label {
+  color: var(--secondary);
+  font-size: clamp(1.45rem, 4.2vw, 3.8rem);
+  font-weight: 850;
+  letter-spacing: 0;
+}
+
+.time-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: min(100%, 560px);
+  gap: 10px;
+  margin: clamp(28px, 5vw, 42px) auto 0;
+}
+
+.time-unit {
+  display: grid;
+  min-width: 0;
+  border-radius: 8px;
+  padding: clamp(14px, 2.4vw, 20px);
+  background: var(--timer-surface);
+}
+
+.time-value {
+  color: var(--countdown);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(2rem, 4.6vw, 3.6rem);
+  font-weight: 850;
+  line-height: 1;
+}
+
+.time-label {
+  margin-top: 8px;
+  color: var(--secondary);
+  font-size: clamp(0.78rem, 1.4vw, 0.95rem);
+  font-weight: 750;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.date-note {
+  margin: clamp(20px, 4vw, 32px) 0 0;
+  color: var(--secondary);
+  font-size: clamp(0.95rem, 1.6vw, 1.08rem);
+  font-weight: 750;
+  letter-spacing: 0;
+}
+
+@media (max-width: 760px) {
+  .shell {
+    place-items: center;
+  }
+
+  .time-row {
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .shell {
+    padding: 16px;
+  }
+
+  .day-count {
+    display: grid;
+    gap: 4px;
+  }
+
+  .time-row {
+    display: grid;
+    gap: 8px;
+  }
+}

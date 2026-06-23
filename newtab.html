@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Big Deadline Chrome Cover</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="countdown" aria-labelledby="countdown-title">
+        <h1 id="countdown-title">days to figure it out</h1>
+
+        <div class="day-count" id="countdown-timer" role="timer" aria-label="Countdown to January 29, 2028" aria-live="polite">
+          <span class="days-value" id="days">000</span>
+          <span class="days-label" id="days-label">days</span>
+        </div>
+
+        <div class="time-row" aria-label="Remaining time today">
+          <div class="time-unit">
+            <span class="time-value" id="hours">00</span>
+            <span class="time-label" id="hours-label">hours</span>
+          </div>
+          <div class="time-unit">
+            <span class="time-value" id="minutes">00</span>
+            <span class="time-label" id="minutes-label">minutes</span>
+          </div>
+          <div class="time-unit">
+            <span class="time-value" id="seconds">00</span>
+            <span class="time-label" id="seconds-label">seconds</span>
+          </div>
+        </div>
+
+        <p class="date-note">January 29, 2028</p>
+      </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="countdown.js"></script>
+  </body>
+</html>
