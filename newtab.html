@@ -7,12 +7,20 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="aurora aurora-a"></div>
+      <div class="aurora aurora-b"></div>
+      <div class="aurora aurora-c"></div>
+      <div class="grain"></div>
+      <div class="vignette"></div>
+    </div>
+
     <main class="shell">
       <section class="countdown" aria-labelledby="countdown-title">
         <h1 id="countdown-title">days to figure it out</h1>
 
-        <div class="day-count" id="countdown-timer" role="timer" aria-label="Countdown to January 29, 2028" aria-live="polite">
-          <span class="days-value" id="days">000</span>
+        <div class="day-count" id="countdown-timer" role="timer" aria-label="Countdown to January 29, 2028">
+          <span class="days-value" id="days">0</span>
           <span class="days-label" id="days-label">days</span>
         </div>
 
@@ -31,11 +39,12 @@
           </div>
         </div>
 
-        <p class="date-note">January 29, 2028</p>
+        <p class="date-note" id="date-note">January 29, 2028</p>
       </section>
     </main>
 
     <script src="config.js"></script>
+    <script src="config.local.js"></script>
     <script src="countdown.js"></script>
   </body>
 </html>

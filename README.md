@@ -1,8 +1,8 @@
 # Big Deadline Chrome Cover
 
-Big Deadline Chrome Cover replaces Chrome's New Tab page with a clean countdown to any date you care about.
+Big Deadline Chrome Cover replaces Chrome's New Tab page with a cinematic countdown to any date you care about: a glowing day counter over a slowly drifting aurora, with glass hours/minutes/seconds cards that tick digit by digit.
 
-It ships with a default countdown to January 29, 2028, but the title, date, labels, and colors are all meant to be edited.
+It ships with a default countdown to January 29, 2028, but the title, date, labels, and colors are all meant to be edited. Animations respect your system's reduced-motion setting.
 
 ## Customize
 
@@ -12,7 +12,6 @@ Open `config.js` and edit the values in `DEADLINE_COVER_CONFIG`:
 window.DEADLINE_COVER_CONFIG = {
   headline: "days to figure it out",
   deadline: "2028-01-29T00:00:00",
-  dateLabel: "January 29, 2028",
   finishedLabel: "the deadline is here",
   labels: {
     days: "days",
@@ -21,16 +20,22 @@ window.DEADLINE_COVER_CONFIG = {
     seconds: "seconds"
   },
   palette: {
-    background: "#f4fff8",
-    headline: "#000f08",
-    countdown: "#1c3738",
-    secondary: "#4d4847",
-    timerSurface: "rgba(139, 170, 173, 0.14)"
+    background: "#050b0a",
+    headline: "#eef7f2",
+    countdown: "#f2fbf6",
+    secondary: "#7f948c",
+    timerSurface: "rgba(148, 210, 189, 0.06)",
+    accentA: "#7bf1c4",
+    accentB: "#59d6e6"
   }
 };
 ```
 
 Use the `deadline` format `YYYY-MM-DDT00:00:00` for a local-time countdown.
+
+The date shown on the page is formatted automatically from `deadline` in your locale. To display custom wording instead, add a `dateLabel: "..."` field.
+
+`accentA` and `accentB` drive the day counter's gradient, the aurora glow, and the date pill — change those two to re-theme the whole page in one move.
 
 ## Install locally
 

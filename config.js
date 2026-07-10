@@ -1,8 +1,9 @@
 // Edit this file to turn the extension into your own deadline cover.
+// Note: this file is committed to git. For a private deadline, leave a
+// placeholder here and put the real date in config.local.js (gitignored).
 window.DEADLINE_COVER_CONFIG = {
   headline: "days to figure it out",
   deadline: "2028-01-29T00:00:00",
-  dateLabel: "January 29, 2028",
   finishedLabel: "the deadline is here",
   labels: {
     days: "days",
@@ -11,10 +12,12 @@ window.DEADLINE_COVER_CONFIG = {
     seconds: "seconds"
   },
   palette: {
-    background: "#f4fff8",
-    headline: "#000f08",
-    countdown: "#1c3738",
-    secondary: "#4d4847",
-    timerSurface: "rgba(139, 170, 173, 0.14)"
+    background: "#050b0a",
+    headline: "#eef7f2",
+    countdown: "#f2fbf6",
+    secondary: "#7f948c",
+    timerSurface: "rgba(148, 210, 189, 0.06)",
+    accentA: "#7bf1c4",
+    accentB: "#59d6e6"
   }
 };
